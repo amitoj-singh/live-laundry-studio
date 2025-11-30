@@ -1,0 +1,17 @@
+<odoo>
+    <record id="laundry_item_tree" model="ir.ui.view">
+        <field name="name">laundry.item.tree</field>
+        <field name="model">laundry.item</field>
+        <!-- <field name="arch" type="xml">
+            <tree>
+                <field name="order_id"/>
+                <field name="garment_type"/>
+                <field name="service_type"/>
+                <field name="quantity"/>
+                <field name="price"/>
+            </tree>
+        </field> -->
+    </record>
+
+    
+</odoo>
